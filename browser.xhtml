@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<html id="tavi-window" xmlns="http://www.w3.org/1999/xhtml" xmlns:xul="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul" windowtype="tavi:main" width="1180" height="800" persist="screenX screenY width height sizemode" sizemode="normal">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src chrome:; style-src chrome: 'unsafe-inline'; img-src data: chrome:; object-src 'none'; base-uri 'none'; form-action 'none'"/>
+<title>Tavi</title>
+<link rel="stylesheet" href="chrome://browser/content/tavi.css"/>
+</head>
+<body>
+<header id="head">
+<div id="bar" class="row">
+<button id="home" class="tool brand" title="Home (Alt + Home)"></button>
+<button id="back" class="tool" title="Back"></button>
+<button id="forward" class="tool" title="Forward"></button>
+<button id="reload" class="tool" title="Reload (Ctrl + R)"></button>
+<form class="row stretch" id="address"><span id="scheme"></span><input class="stretch" id="url" aria-label="Address or search" placeholder="Search or enter address" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="go"/><button type="button" id="star" title="Bookmark"></button></form>
+<button class="tool" id="count" title="Tabs"><span>1</span></button>
+<button id="new" class="tool" title="New tab (Ctrl + T)"></button>
+<button id="wipe" class="tool" title="Clear browsing data (Ctrl + Shift + Del)" aria-label="Clear browsing data"></button>
+<button id="menu" class="tool" title="Menu"></button>
+</div><div id="loading" hidden="hidden"></div></header>
+<aside id="signInHint" role="dialog" aria-labelledby="signInTitle" hidden="hidden">
+<div class="row promptHead"><span id="signInMark"></span><div class="stretch"><strong id="signInTitle"></strong><div id="signInOrigin"></div></div></div>
+<div id="signInList"></div><div id="signInNotice"></div>
+<div class="row promptFoot"><button id="signInNo" class="primary cancel"></button><button id="signInYes" class="primary"></button></div>
+</aside>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" id="art" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="var(--far)"/><stop offset="1" stop-color="var(--sea)"/></linearGradient>
+ <linearGradient id="gleam" x2="0" y2="1"><stop stop-color="var(--foam)" stop-opacity=".66"/><stop offset="1" stop-color="var(--foam)" stop-opacity="0"/></linearGradient>
+ <path id="fir" d="M0 0l-2-24-17 2 10-15-7 1 10-18-6 2 9-19-4 3 7-32 7 32-4-3 9 19-6-2 10 18-7-1 10 15-17-2L2 0Z"/>
+</defs>
+<circle cx="1152" cy="452" r="83" fill="var(--sun)" opacity=".18"/>
+<circle cx="1152" cy="452" r="65" fill="var(--sun)"/>
+<path fill="var(--foam)" opacity=".55" d="M952 449q87-5 120-12t93 8l60 4ZM82 326q84-2 137-15t114 8l80 7ZM21 344h223q-94-16-223 0Z"/>
+<g fill="none" stroke="var(--pine)" stroke-width="2" stroke-linecap="round"><path d="M242 404q9-4 15 3 4-10 17-11M290 378q6-3 11 3 3-7 12-8M302 418q5-2 9 2 4-6 10-6"/></g>
+<path fill="var(--far)" d="M0 425L139 386 241 448 283 442 407 500 485 521 572 530 686 567 767 543 814 548 888 521 920 528 1001 494 1050 514 1140 483 1191 500 1350 387 1440 409V620H0Z"/>
+<path fill="var(--mid)" d="M0 371L80 412 143 481 202 473 281 518 323 520 388 549 487 562 559 583 711 600 853 589 978 545 1051 554 1142 525 1179 534 1289 476 1342 480 1440 441V637H0Z"/>
+<path fill="var(--near)" d="M0 441Q92 506 153 516T303 567L380 578 452 604 570 620H0ZM1440 430L1391 460 1303 527 1234 537 1191 556 1130 564 1074 591 931 620H1440Z"/>
+<path fill="url(#water)" d="M0 607H1440V800H0Z"/>
+<path fill="url(#gleam)" d="M1084 607H1197L1266 800H914Z"/>
+<path fill="var(--pine)" opacity=".16" d="M0 607H570L462 620 482 630 326 650 359 658 208 725 0 740ZM1440 607H940L1093 627 1064 632 1244 680 1440 726Z"/>
+<g id="ripples"></g>
+<path fill="var(--pine)" d="M0 496L140 553 235 597 342 629 415 649 0 646ZM1440 501L1331 560 1274 597 1171 622 1098 630 1440 634Z"/>
+<g id="forest"></g>
+<g transform="translate(891 687)"><path fill="var(--deep)" d="M-31 0H31L18 8H-19Z"/><path fill="#fffcdf" d="M-3-71V-4H-30Q-15-20-3-71Z"/><path fill="#f28f57" d="M1-57L27-4H1Z"/><path opacity=".27" fill="var(--pine)" d="M-22 12H21L-11 17 14 23 -18 21Z"/></g>
+<path fill="var(--deep)" d="M0 585Q86 656 125 671T267 724L424 773 549 800H0ZM1440 605L1358 676 1290 713 1213 729 1106 777 1041 800H1440Z"/>
+<g id="grove"></g>
+</svg>
+<div id="center"><h1 class="row"><span class="brand"></span>Tavi</h1>
+<form class="search row" id="search"><span id="lens"></span><input id="query" class="stretch" placeholder="Search" aria-label="Search" autocomplete="off" autocapitalize="off" enterkeyhint="search"/><button class="go" title="Go"></button></form>
+<div id="quick"></div></div>
+<div id="meta" class="row"><span id="clock"></span><div id="shortcuts" class="row"><button id="historyBtn" class="tool" title="History"></button><button id="settingsBtn" class="tool" title="Settings"></button><button id="toggle" class="tool" title="Switch theme"></button><button id="profile" title="Google Account"></button></div></div>
+<div id="site" hidden="hidden"><section id="error" hidden="hidden"><div id="symbol"></div><h2 id="errTitle"></h2><p id="errText"></p><button class="primary" id="playOffline">Play offline</button><canvas id="offlineGame" width="480" height="280" hidden="hidden"></canvas><button class="primary" id="retry">Try again</button><button class="entry" id="errHome">Home</button></section></div>
+<div id="deck"></div>
+<div id="toast" role="status" hidden="hidden"></div>
+<div id="veil" hidden="hidden"><section id="panel"><div class="row"><button class="tool" id="goBack" title="Back"></button><h2 class="stretch" id="heading"></h2><button id="dismiss" class="tool" title="Close"></button></div><div id="items"></div></section></div>
+</main>
+<script src="chrome://browser/content/tavi.js"></script>
+</body></html>
