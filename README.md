@@ -9,3 +9,11 @@
 Результат находится в fix/Tavi-3.5.1-Setup-x86.exe. Скрипт использует лаунчер из базовой сборки. Его исходник включён отдельно.
 
 Изменения модулей Gecko применяются к файлам из базовой сборки. Оригинальные модули Gecko и их модификации распространяются по MPL 2.0. Сведения о компонентах Gecko находятся в about:license.
+
+## License
+
+Copyright (c) 2026 VladisApps
+
+Licensed under the VladisApps Public License v1.0.
+
+See the [LICENSE](LICENSE) file for details.
